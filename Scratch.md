@@ -7,3 +7,7 @@
 
 ## Loading initial data via fixture
 https://docs.djangoproject.com/en/3.0/howto/initial-data/
+
+##Model Relationships
+https://docs.djangoproject.com/en/3.0/topics/db/models/#relationships
+https://docs.djangoproject.com/en/3.0/topics/db/examples/many_to_many/
