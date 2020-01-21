@@ -40,3 +40,30 @@ postgres-# \d viewer_employment
  end_date     | date                   |           | not null | 
  leave_reason | character varying(512) |           | not null | 
 ```
+
+```
+postgres=# SELECT * from viewer_employment;
+ id | company_name |   job_title    | start_date |  end_date  |        leave_reason        
+----+--------------+----------------+------------+------------+----------------------------
+  1 | AB Corp      | Button Smasher | 2020-01-21 | 2020-01-01 | Better Button Smashing Job
+(1 row)
+
+postgres=# SELECT * from viewer_employment_duties;
+ id | employment_id | duty_id 
+----+---------------+---------
+  1 |             1 |       1
+  2 |             1 |       2
+  3 |             1 |       3
+(3 rows)
+
+postgres=# SELECT * from viewer_duty;
+ id | description  
+----+--------------
+  1 | Test Duty
+  2 | Another Duty
+  3 | Last Duty
+(3 rows)
+
+postgres=# 
+
+```
