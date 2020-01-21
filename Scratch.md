@@ -5,6 +5,10 @@
 ### Running db migrations after changing model
 ```docker-compose run web python3 manage.py makemigrations viewer && python3 manage.py sqlmigrate viewer 0001 && python3 manage.py migrate```
 
+### Dropping all the pgsql tables
+
+```drop table viewer_duty CASCADE; drop table viewer_employee CASCADE; drop table viewer_employee_exposures CASCADE; drop table viewer_employment CASCADE; drop table viewer_employment_duties CASCADE; drop table viewer_employment_projects CASCADE; drop table viewer_project CASCADE; drop table viewer_tech CASCADE; drop table viewer_techfield CASCADE;```
+
 ## Loading initial data via fixture
 https://docs.djangoproject.com/en/3.0/howto/initial-data/
 
