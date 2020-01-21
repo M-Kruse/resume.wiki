@@ -26,3 +26,17 @@ Out[3]: <bound method Model.save of <Employment: AB Corp>>
 
 In [4]:   
 ```
+
+```
+postgres-# \d viewer_duty
+ id          | integer                |           | not null | nextval('viewer_duty_id_seq'::regclass)
+ description | character varying(256) |           | not null | 
+
+postgres-# \d viewer_employment
+ id           | integer                |           | not null | nextval('viewer_employment_id_seq'::regclass)
+ company_name | character varying(128) |           | not null | 
+ job_title    | character varying(64)  |           | not null | 
+ start_date   | date                   |           | not null | 
+ end_date     | date                   |           | not null | 
+ leave_reason | character varying(512) |           | not null | 
+```
