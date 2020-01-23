@@ -71,3 +71,35 @@ postgres=# SELECT * from viewer_duty;
 postgres=# 
 
 ```
+
+Error when using invalid characters for rds db name
+```
+
+Error: Error creating DB Instance: InvalidParameterValue: DBName must begin with a letter and contain only alphanumeric characters.
+        status code: 400, request id: b131994c-15eb-4afd-ac52-44d1e88da941, {
+  AllocatedStorage: 5,
+  AutoMinorVersionUpgrade: true,
+  BackupRetentionPeriod: 0,
+  CopyTagsToSnapshot: false,
+  DBInstanceClass: "db.t2.micro",
+  DBInstanceIdentifier: "db",
+  DBName: "django-app_resume_dev",
+  DBSubnetGroupName: "rds_django-app",
+  DeletionProtection: false,
+  Engine: "postgres",
+  EngineVersion: "9.5.2",
+  MasterUserPassword: "********",
+  MasterUsername: "dbadmin",
+  PubliclyAccessible: false,
+  StorageEncrypted: false,
+  Tags: [{
+      Key: "Name",
+      Value: "Postgres Database in us-east-1"
+    }],
+  VpcSecurityGroupIds: ["sg-0b3d611cdb4081711"]
+}
+
+  on db_instance.tf line 25, in resource "aws_db_instance" "db":
+  25: resource "aws_db_instance" "db" {
+
+```
